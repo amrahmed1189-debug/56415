@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>عرض توزيعات العيد</title>
+
+<style>
+body{
+    font-family: Tahoma, Arial;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    margin:0;
+    padding:20px;
+    color:#fff;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    background:#ffffff;
+    color:#333;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.header{
+    text-align:center;
+    background:linear-gradient(45deg,#8b0000,#d4af37);
+    color:white;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.header h1{
+    margin:0;
+    font-size:28px;
+}
+
+.period{
+    text-align:center;
+    font-size:18px;
+    margin:15px 0;
+    font-weight:bold;
+    color:#8b0000;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.card{
+    border:2px solid #d4af37;
+    border-radius:12px;
+    padding:15px;
+    background:#fffaf0;
+}
+
+.card h2{
+    text-align:center;
+    color:#8b0000;
+    margin-bottom:10px;
+}
+
+.code{
+    text-align:center;
+    font-weight:bold;
+    color:#555;
+    margin-bottom:10px;
+}
+
+.details{
+    font-size:15px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.price-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.price-table th{
+    background:#8b0000;
+    color:white;
+    padding:8px;
+    font-size:14px;
+}
+
+.price-table td{
+    text-align:center;
+    padding:8px;
+    border:1px solid #ddd;
+    font-weight:bold;
+}
+
+.footer{
+    text-align:center;
+    margin-top:25px;
+    font-size:16px;
+    font-weight:bold;
+    color:#8b0000;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h1>🎁 عرض توزيعات العيد 🎁</h1>
+</div>
+
+<div class="period">
+الفترة: من 26 / 02 / 2026 وحتى نهاية موسم رمضان 2026<br>
+يشمل الفروع: الكويت – البحرين – عمان
+</div>
+
+
+<div class="cards">
+
+<!-- العرض الأول -->
+<div class="card">
+    <h2>عدد 10 حبات توزيعة العيد</h2>
+    <div class="code">كود المنتج: 40528</div>
+
+    <div class="details">
+    توزيعات العيد<br>
+    دهن فروتي عنبر 3 مل<br>
+    +<br>
+    كسرة موروكي
+    </div>
+
+    <table class="price-table">
+        <tr>
+            <th>الدولة</th>
+            <th>السعر</th>
+        </tr>
+        <tr>
+            <td>الكويت 🇰🇼</td>
+            <td>16.5 د.ك</td>
+        </tr>
+        <tr>
+            <td>البحرين 🇧🇭</td>
+            <td>20.5 د.ب</td>
+        </tr>
+        <tr>
+            <td>عمان 🇴🇲</td>
+            <td>20.75 ر.ع</td>
+        </tr>
+    </table>
+</div>
+
+
+<!-- العرض الثاني -->
+<div class="card">
+    <h2>عدد 10 حبات توزيعة العيد</h2>
+    <div class="code">كود المنتج: 40529</div>
+
+    <div class="details">
+    توزيعات العيد<br>
+    دهن 3 مل<br>
+    +<br>
+    كسرة عود موروكي
+    </div>
+
+    <table class="price-table">
+        <tr>
+            <th>الدولة</th>
+            <th>السعر</th>
+        </tr>
+        <tr>
+            <td>الكويت 🇰🇼</td>
+            <td>24.75 د.ك</td>
+        </tr>
+        <tr>
+            <td>البحرين 🇧🇭</td>
+            <td>30.75 د.ب</td>
+        </tr>
+        <tr>
+            <td>عمان 🇴🇲</td>
+            <td>31.25 ر.ع</td>
+        </tr>
+    </table>
+</div>
+
+</div>
+
+<div class="footer">
+يرجى تعميم العرض على جميع الفروع والعمل على تحقيق أفضل المبيعات خلال الموسم
+</div>
+
+</div>
+
+</body>
+</html>
